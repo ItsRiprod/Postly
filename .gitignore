@@ -20,6 +20,7 @@ gradle-app.setting
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
 /lib
+/libs
 /run
 /bin
 TODO.md

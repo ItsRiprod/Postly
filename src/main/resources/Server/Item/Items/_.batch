@@ -1,0 +1,23 @@
+{
+  "BlockType": {
+    "InteractionHint": "server.interactionHints.edit",
+    "Interactions": {
+      "Use": "Postly_Sign_Use"
+    },
+    "State": {
+      "Definitions": {
+        "Written_Exclamation": { "Particles+": [{ "SystemId": "Written_Sign_Exclamation", "ClearParticlesOnRemove": true }] },
+        "Written_Angry": { "Particles+": [{ "SystemId": "Written_Sign_Angry", "ClearParticlesOnRemove": true }] },
+        "Written_Heart": { "Particles+": [{ "SystemId": "Written_Sign_Heart", "ClearParticlesOnRemove": true }] },
+        "Written_Question": { "Particles+": [{ "SystemId": "Written_Sign_Question", "ClearParticlesOnRemove": true }] },
+        "Written_Star": { "Particles+": [{ "SystemId": "Written_Sign_Star", "ClearParticlesOnRemove": true }] },
+        "Written_Pin": { "Particles+": [{ "SystemId": "Written_Sign_Pin", "ClearParticlesOnRemove": true }] },
+        "Written_Cave": { "Particles+": [{ "SystemId": "Written_Sign_Cave", "ClearParticlesOnRemove": true }] },
+        "Written_Swirl": { "Particles+": [{ "SystemId": "Written_Sign_Swirl", "ClearParticlesOnRemove": true }] },
+        "Written_Camp": { "Particles+": [{ "SystemId": "Written_Sign_Camp", "ClearParticlesOnRemove": true }] },
+        "Written_Chest": { "Particles+": [{ "SystemId": "Written_Sign_Chest", "ClearParticlesOnRemove": true }] },
+        "Written_Sword": { "Particles+": [{ "SystemId": "Written_Sign_Sword", "ClearParticlesOnRemove": true }] }
+      }
+    }
+  }
+}
