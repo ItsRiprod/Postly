@@ -1,3 +1,6 @@
+# [0.1.4-pre.8]
+added pre-release compatibility
+
 # [0.1.4]
 updated patchly to v3.7.0
 updated patches to use glob patterns in the path

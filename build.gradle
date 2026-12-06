@@ -71,14 +71,14 @@ hytaleTools {
 
 hytalePublisher {
     version       = project.version
-    releaseType   = "release"
+    releaseType   = "prerelease"
     changelogFile = "changelog.md"
     gameVersion   = project.hytale_version.toString()
 
     modtale {
         enabled   = true
         projectId = project.modtale_uuid
-        patchline = 'release'
+        patchline = 'prerelease'
     }
 
     curseforge {
