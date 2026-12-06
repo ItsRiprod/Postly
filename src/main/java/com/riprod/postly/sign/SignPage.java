@@ -10,6 +10,7 @@ import com.hypixel.hytale.protocol.packets.interface_.CustomUIEventBindingType;
 import com.hypixel.hytale.server.core.Message;
 import com.hypixel.hytale.server.core.asset.type.blocktype.config.BlockType;
 import com.hypixel.hytale.server.core.asset.type.blocktype.config.StateData;
+import com.hypixel.hytale.server.core.entity.entities.Player;
 import com.hypixel.hytale.server.core.entity.entities.player.pages.InteractiveCustomUIPage;
 import com.hypixel.hytale.server.core.modules.block.BlockModule;
 import com.hypixel.hytale.server.core.ui.Value;
@@ -106,6 +107,10 @@ public class SignPage extends InteractiveCustomUIPage<SignPage.PageData> {
             eventBuilder.addEventBinding(CustomUIEventBindingType.Activating, selector,
                 EventData.of(PageData.SYMBOL, symbol.state()));
         }
+        final var selectedIndex = indexOf(selectedState);
+        if (selectedIndex >= 0) {
+            store.getExternalData().getWorld().execute(() -> scrollToSymbol(ref, selectedIndex));
+        }
 
         eventBuilder.addEventBinding(CustomUIEventBindingType.Activating, "#SaveButton", new EventData()
             .append(PageData.TEXT, "#TextInput.Value"));
@@ -135,6 +140,16 @@ public class SignPage extends InteractiveCustomUIPage<SignPage.PageData> {
         if (current >= 0) {
             commandBuilder.set("#Symbols[" + current + "].Style", SELECTED_SYMBOL_STYLE);
         }
+        sendUpdate(commandBuilder);
+    }
+
+    private void scrollToSymbol(@Nonnull Ref<EntityStore> ref, int index) {
+        if (!ref.isValid()) return;
+        final var player = ref.getStore().getComponent(ref, Player.getComponentType());
+        if (player == null || player.getPageManager().getCustomPage() != this) return;
+
+        final var commandBuilder = new UICommandBuilder();
+        commandBuilder.set("#Symbols.ScrollChildIndexIntoView", index);
         sendUpdate(commandBuilder);
     }
 

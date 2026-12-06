@@ -44,8 +44,10 @@ $C.@PageOverlay {
         }
 
         Group #Symbols {
-          LayoutMode: CenterMiddle;
-          Anchor: (Height: 38);
+          LayoutMode: LeftScrolling;
+          Anchor: (Height: 50);
+          ScrollbarStyle: $C.@DefaultScrollbarStyle;
+          MouseWheelScrollBehaviour: HorizontalOnly;
         }
       }
 

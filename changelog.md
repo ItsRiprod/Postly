@@ -1,3 +1,10 @@
+# [0.1.4]
+updated patchly to v3.7.0
+updated patches to use glob patterns in the path
+added NoEntry and Store icons
+Updated to be pre-release compatible
+Added every creative menu icon
+
 # [0.1.3]
 updated to support hytale 7.7
 
