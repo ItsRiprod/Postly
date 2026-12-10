@@ -20,6 +20,7 @@ import com.hypixel.hytale.server.core.ui.builder.UIEventBuilder;
 import com.hypixel.hytale.server.core.universe.PlayerRef;
 import com.hypixel.hytale.server.core.universe.world.chunk.BlockOperations;
 import com.hypixel.hytale.server.core.universe.world.chunk.section.BlockSection;
+import com.hypixel.hytale.server.core.universe.world.storage.ChunkGrid;
 import com.hypixel.hytale.server.core.universe.world.storage.ChunkStore;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
 import org.joml.Vector3i;
@@ -186,7 +187,10 @@ public class SignPage extends InteractiveCustomUIPage<SignPage.PageData> {
         final var position = new Vector3i();
         if (!info.fillWorldPos(chunkStore, position)) return;
 
-        BlockOperations.setBlockInteractionState(chunkStore.getExternalData(), info.getSectionRef(),
+        final var chunkGrid = ChunkGrid.getParentChunkGrid(chunkStore, info.getSectionRef());
+        if (chunkGrid == null) return;
+
+        BlockOperations.setBlockInteractionState(chunkGrid, info.getSectionRef(),
             position.x, position.y, position.z, currentType, targetState, false);
     }
 

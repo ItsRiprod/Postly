@@ -1,3 +1,6 @@
+# [0.1.5]
+updated to Hytale Update 8
+
 # [0.1.4-pre.8]
 added pre-release compatibility
 

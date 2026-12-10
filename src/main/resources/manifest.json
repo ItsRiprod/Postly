@@ -1,7 +1,7 @@
 {
     "Group": "Riprod",
     "Name": "Postly",
-    "Version": "0.1.4-pre.8",
+    "Version": "0.1.5",
     "Description": "A simple sign mod for those who just want some organization.",
     "Authors": [
         {
@@ -9,7 +9,7 @@
         }
     ],
     "Website": "https://modtale.net/mod/postly",
-    "ServerVersion": ">=0.7.0 <=0.8.0 || >=0.8.0-pre.0 <0.8.0",
+    "ServerVersion": "^0.8.0",
     "Dependencies": {
         
     },
