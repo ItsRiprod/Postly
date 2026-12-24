@@ -1,3 +1,6 @@
+# [0.1.6]
+Updated patchly to 3.7.3
+
 # [0.1.5]
 updated to Hytale Update 8
 
