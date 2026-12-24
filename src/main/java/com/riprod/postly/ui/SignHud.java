@@ -1,8 +1,10 @@
-package com.riprod.postly.sign;
+package com.riprod.postly.ui;
 
 import com.hypixel.hytale.server.core.entity.entities.player.hud.CustomUIHud;
 import com.hypixel.hytale.server.core.ui.builder.UICommandBuilder;
 import com.hypixel.hytale.server.core.universe.PlayerRef;
+import com.riprod.postly.sign.SignSight;
+import com.riprod.postly.sign.SignSight.Sighting;
 
 import javax.annotation.Nonnull;
 import javax.annotation.Nullable;

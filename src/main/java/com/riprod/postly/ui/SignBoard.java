@@ -1,4 +1,4 @@
-package com.riprod.postly.sign;
+package com.riprod.postly.ui;
 
 import com.hypixel.hytale.server.core.asset.type.blocktype.config.BlockType;
 import com.hypixel.hytale.server.core.asset.util.ColorParseUtil;

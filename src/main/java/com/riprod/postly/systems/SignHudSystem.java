@@ -1,4 +1,4 @@
-package com.riprod.postly.sign;
+package com.riprod.postly.systems;
 
 import com.hypixel.hytale.component.ArchetypeChunk;
 import com.hypixel.hytale.component.CommandBuffer;
@@ -8,6 +8,9 @@ import com.hypixel.hytale.component.system.tick.EntityTickingSystem;
 import com.hypixel.hytale.server.core.entity.entities.Player;
 import com.hypixel.hytale.server.core.universe.PlayerRef;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
+import com.riprod.postly.sign.SignSight;
+import com.riprod.postly.sign.SignSight.Sighting;
+import com.riprod.postly.ui.SignHud;
 
 import javax.annotation.Nonnull;
 

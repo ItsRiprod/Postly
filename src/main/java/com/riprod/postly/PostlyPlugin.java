@@ -6,9 +6,10 @@ import com.hypixel.hytale.server.core.plugin.JavaPlugin;
 import com.hypixel.hytale.server.core.plugin.JavaPluginInit;
 import com.hypixel.hytale.server.core.universe.world.storage.ChunkStore;
 import com.riprod.patchly.PatchManager;
-import com.riprod.postly.sign.SignHudSystem;
-import com.riprod.postly.sign.SignPage;
-import com.riprod.postly.sign.SignText;
+import com.riprod.postly.components.SignText;
+import com.riprod.postly.systems.SignHudSystem;
+import com.riprod.postly.systems.SignStateFallbackSystem;
+import com.riprod.postly.ui.SignPage;
 
 import javax.annotation.Nonnull;
 
@@ -40,6 +41,7 @@ public final class PostlyPlugin extends JavaPlugin {
             this, SignPage.class, "PostlySign", SignPage::tryCreate, ChunkStore.REGISTRY::newHolder);
 
         getEntityStoreRegistry().registerSystem(new SignHudSystem());
+        getChunkStoreRegistry().registerSystem(new SignStateFallbackSystem());
     }
 
     public ComponentType<ChunkStore, SignText> getSignTextComponentType() {

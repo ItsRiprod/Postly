@@ -1,4 +1,4 @@
-package com.riprod.postly.sign;
+package com.riprod.postly.components;
 
 import com.hypixel.hytale.codec.Codec;
 import com.hypixel.hytale.codec.KeyedCodec;

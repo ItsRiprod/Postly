@@ -1,3 +1,6 @@
+# [0.1.7]
+Fixed blocks that turned purple and black after updating from an older version. Blocks saved with a sign state that no longer exists now go back to their normal look when a player comes near them, and keep their sign text
+
 # [0.1.6]
 Updated patchly to 3.7.3
 

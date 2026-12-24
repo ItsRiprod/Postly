@@ -14,6 +14,8 @@ import com.hypixel.hytale.server.core.universe.world.chunk.section.BlockSection;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
 import com.hypixel.hytale.server.core.util.FillerBlockUtil;
 import com.hypixel.hytale.server.core.util.TargetUtil;
+import com.riprod.postly.components.SignText;
+
 import org.joml.Vector2d;
 import org.joml.Vector3d;
 

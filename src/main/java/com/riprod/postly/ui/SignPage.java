@@ -1,4 +1,4 @@
-package com.riprod.postly.sign;
+package com.riprod.postly.ui;
 
 import com.hypixel.hytale.codec.Codec;
 import com.hypixel.hytale.codec.KeyedCodec;
@@ -23,6 +23,9 @@ import com.hypixel.hytale.server.core.universe.world.chunk.section.BlockSection;
 import com.hypixel.hytale.server.core.universe.world.storage.ChunkGrid;
 import com.hypixel.hytale.server.core.universe.world.storage.ChunkStore;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
+import com.riprod.postly.components.SignText;
+import com.riprod.postly.sign.SignSymbol;
+
 import org.joml.Vector3i;
 
 import javax.annotation.Nonnull;
